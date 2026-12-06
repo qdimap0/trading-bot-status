@@ -1,0 +1,146 @@
+{
+ "updated_at": "2026-12-06T18:09:16Z",
+ "regime": {
+  "label": "Риск-офф",
+  "why": "В пятницу акции ИИ обвалили Nasdaq на 2,4%, индекс страха VIX вырос до 21,7, а отчёт по рынку труда вышел заметно слабее ожиданий."
+ },
+ "items": [
+  {
+   "tag": "Касается бота",
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "AAPL",
+    "QQQ",
+    "SPY"
+   ],
+   "affects_bot": true,
+   "title": "Акции ИИ во главе с Nvidia потянули Уолл-стрит вниз",
+   "plain": "В пятницу S&P 500 упал на 1,5% (до 7 297), Nasdaq — на 2,4%, технологический сектор — на 3,8%. Поводом стало сообщение, что Nvidia откладывает квартальную отчётность. Большинство акций при этом выросли — упали именно самые крупные техкомпании, которые сильнее всего влияют на индексы. У бота открыты AAPL и MSFT, а QQQ и NVDA есть в его списках.",
+   "source": "Reuters / AP",
+   "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries",
+   "time": "2026-12-04"
+  },
+  {
+   "tag": "Рынок США",
+   "tickers": [
+    "SPY",
+    "IWM"
+   ],
+   "affects_bot": true,
+   "title": "Рынок труда США неожиданно сократился",
+   "plain": "Работодатели сократили на 6 000 рабочих мест больше, чем создали, хотя ждали прироста на 90 000. Слабая экономика — повод для ФРС не повышать ставку, поэтому доходности облигаций упали. Для акций это двоякая новость: меньше риск дорогих кредитов, но больше страх замедления экономики.",
+   "source": "AP",
+   "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+   "time": "2026-12-04"
+  },
+  {
+   "tag": "Мир",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "GLD"
+   ],
+   "affects_bot": true,
+   "title": "На этой неделе — последнее в 2026 году решение ФРС по ставке",
+   "plain": "ФРС заседает 8–9 декабря, решение объявят в среду, 9 декабря, в 22:00 по Кишинёву, затем пресс-конференция. До отчёта о рабочих местах рынок закладывал повышение ставки на 0,25 п.п. Решения ФРС двигают почти все рынки сразу — в такие дни цены скачут сильнее обычного.",
+   "source": "Federal Reserve / FedRateCalc",
+   "url": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/",
+   "time": "2026-12-09"
+  },
+  {
+   "tag": "Крипта",
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "affects_bot": true,
+   "title": "Биткоин за неделю упал примерно с $59 тыс. до $45 тыс.",
+   "plain": "3 декабря биткоин рухнул к $51 тыс. на фоне опасений, что будущие квантовые компьютеры смогут взломать криптографию сети; 4 декабря торговался около $50,7 тыс. По данным CoinGecko, 6 декабря цена около $45,5 тыс. (+8% за сутки после ещё более глубокого падения). ETH и SOL падали вместе с ним. Крипта есть в стратегиях бота trend и crypto_breakout_1h.",
+   "source": "Coinpedia / Hyperdash / CoinGecko",
+   "url": "https://hyperdash.com/news/stocks-fall-at-midday-as-jobs-miss-meets-tech-jitters-treasury-yields-drop",
+   "time": "2026-12-06"
+  },
+  {
+   "tag": "Рынок США",
+   "tickers": [
+    "GLD"
+   ],
+   "affects_bot": true,
+   "title": "Золото подорожало на 1,2%",
+   "plain": "В пятницу золото выросло до $3 817 за унцию, а нефть WTI подешевела на 1,5%. Когда акции и крипта падают, часть денег уходит в «защитные» активы вроде золота. Фонд золота GLD есть в стратегии бота trend.",
+   "source": "StockMarketWatch",
+   "url": "https://stockmarketwatch.com/digest/2026-12-04",
+   "time": "2026-12-04"
+  },
+  {
+   "tag": "Рынок США",
+   "tickers": [
+    "AVGO",
+    "COST",
+    "ADBE"
+   ],
+   "affects_bot": false,
+   "title": "Отчёты недели: Adobe, Broadcom, Costco",
+   "plain": "Adobe отчитается 9 декабря, Broadcom и Costco — 10 декабря после закрытия торгов. Broadcom — крупная компания из мира ИИ-чипов, её отчёт может снова качнуть техсектор.",
+   "source": "StockMarketWatch",
+   "url": "https://stockmarketwatch.com/digest/2026-12-04",
+   "time": "2026-12-04"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-08",
+   "event": "Начало заседания ФРС",
+   "importance": "среднее"
+  },
+  {
+   "date": "2026-12-09",
+   "event": "Решение ФРС по ставке (22:00 Кишинёв) и пресс-конференция",
+   "importance": "важно"
+  },
+  {
+   "date": "2026-12-09",
+   "event": "Отчёт Adobe (после закрытия)",
+   "importance": "среднее"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Инфляция CPI за ноябрь (15:30 Кишинёв)",
+   "importance": "важно"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Отчёты Broadcom и Costco (после закрытия)",
+   "importance": "среднее"
+  }
+ ],
+ "quotes": [
+  {
+   "symbol": "S&P 500",
+   "close": 7297.07,
+   "change_pct": -1.47
+  },
+  {
+   "symbol": "Nasdaq",
+   "close": 24186.78,
+   "change_pct": -2.37
+  },
+  {
+   "symbol": "Dow",
+   "close": 50760.79,
+   "change_pct": -0.77
+  },
+  {
+   "symbol": "Gold",
+   "close": 3817.0,
+   "change_pct": 1.22
+  },
+  {
+   "symbol": "BTC",
+   "close": 45478,
+   "change_pct": 8.06
+  }
+ ]
+}
